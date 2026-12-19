@@ -26,8 +26,9 @@ const env = {
   ChinaUnicom_10010v4_appid: process.env.CHINAUNICOM_APPID || '',
   ChinaUnicom_10010v4_title: process.env.CHINAUNICOM_TITLE || '[套餐]',
   ChinaUnicom_10010v4_desc: process.env.CHINAUNICOM_DESC || '',
-  // HTTP 超时（秒）：脚本读 ChinaUnicom_10010v4_http_timeout，默认 15s，海外 runner 慢调到 60
-  ChinaUnicom_10010v4_http_timeout: process.env.ChinaUnicom_10010v4_http_timeout || process.env.CHINAUNICOM_HTTP_TIMEOUT || '60',
+  // HTTP 超时：脚本 KEY_HTTP_TIMEOUT 的单位是「秒」，got 内部会 ×1000 转毫秒。
+  // 海外 runner 访问联通慢，设 90 秒（原来默认 15 秒必超时）。
+  ChinaUnicom_10010v4_http_timeout: process.env.ChinaUnicom_10010v4_http_timeout || process.env.CHINAUNICOM_HTTP_TIMEOUT || '90',
   // 钉钉推送（sendNotify.js 读取）
   DD_BOT_TOKEN: process.env.DD_BOT_TOKEN || '',
   DD_BOT_SECRET: process.env.DD_BOT_SECRET || '',
