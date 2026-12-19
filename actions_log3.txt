@@ -1,0 +1,251 @@
+﻿2026-12-19T09:22:33.0712243Z Current runner version: '2.338.2'
+2026-12-19T09:22:33.0738901Z ##[group]Runner Image Provisioner
+2026-12-19T09:22:33.0740094Z Hosted Compute Agent
+2026-12-19T09:22:33.0740833Z Version: 20261207.648
+2026-12-19T09:22:33.0741684Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-19T09:22:33.0742595Z Build Date: 2026-12-07T12:11:09Z
+2026-12-19T09:22:33.0743449Z Worker ID: {06ee305e-67a6-4590-bdda-06c139375487}
+2026-12-19T09:22:33.0744329Z Region: eastus
+2026-12-19T09:22:33.0745055Z Cloud: Azure
+2026-12-19T09:22:33.0745749Z ##[endgroup]
+2026-12-19T09:22:33.0748999Z ##[group]Operating System
+2026-12-19T09:22:33.0749789Z Ubuntu
+2026-12-19T09:22:33.0751178Z 26.04.1
+2026-12-19T09:22:33.0751913Z LTS
+2026-12-19T09:22:33.0752628Z ##[endgroup]
+2026-12-19T09:22:33.0753342Z ##[group]Runner Image
+2026-12-19T09:22:33.0754130Z Image: ubuntu-26.04
+2026-12-19T09:22:33.0754857Z Version: 20261214.36.1
+2026-12-19T09:22:33.0756522Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2***4-Readme.md
+2026-12-19T09:22:33.0758742Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-19T09:22:33.0759900Z ##[endgroup]
+2026-12-19T09:22:33.0761339Z ##[group]GITHUB_TOKEN Permissions
+2026-12-19T09:22:33.0763779Z Contents: read
+2026-12-19T09:22:33.0764583Z Metadata: read
+2026-12-19T09:22:33.0765303Z Packages: read
+2026-12-19T09:22:33.0765966Z ##[endgroup]
+2026-12-19T09:22:33.0768755Z Secret source: Actions
+2026-12-19T09:22:33.0769947Z Cache mode: write
+2026-12-19T09:22:33.0770819Z Prepare workflow directory
+2026-12-19T09:22:33.1123944Z Prepare all required actions
+2026-12-19T09:22:33.1196706Z Getting action download info
+2026-12-19T09:22:33.4213501Z Download action repository 'actions/checkout@v4' (SHA:11d59***a326750d5838078e36cf38b85af677262)
+2026-12-19T09:22:33.5439380Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-12-19T09:22:33.6191461Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43***7fa02)
+2026-12-19T09:22:33.8084445Z Complete job name: query
+2026-12-19T09:22:33.8969221Z ##[group]Run actions/checkout@v4
+2026-12-19T09:22:33.8970197Z with:
+2026-12-19T09:22:33.8970748Z   repository: guguguanguan/unicom-ql
+2026-12-19T09:22:33.8974564Z   token: ***
+2026-12-19T09:22:33.8975107Z   ssh-strict: true
+2026-12-19T09:22:33.8975645Z   ssh-user: git
+2026-12-19T09:22:33.8976188Z   persist-credentials: true
+2026-12-19T09:22:33.8976767Z   clean: true
+2026-12-19T09:22:33.8977491Z   sparse-checkout-cone-mode: true
+2026-12-19T09:22:33.8978172Z   fetch-depth: 1
+2026-12-19T09:22:33.8978699Z   fetch-tags: false
+2026-12-19T09:22:33.8979247Z   show-progress: true
+2026-12-19T09:22:33.8979781Z   lfs: false
+2026-12-19T09:22:33.8980281Z   submodules: false
+2026-12-19T09:22:33.8980832Z   set-safe-directory: true
+2026-12-19T09:22:33.8981446Z   allow-unsafe-pr-checkout: false
+2026-12-19T09:22:33.8982329Z ##[endgroup]
+2026-12-19T09:22:34.0024799Z Syncing repository: guguguanguan/unicom-ql
+2026-12-19T09:22:34.0027998Z ##[group]Getting Git version info
+2026-12-19T09:22:34.0029425Z Working directory is '/home/runner/work/unicom-ql/unicom-ql'
+2026-12-19T09:22:34.0031326Z [command]/usr/bin/git version
+2026-12-19T09:22:34.0056278Z git version 2.56.1
+2026-12-19T09:22:34.0079398Z ##[endgroup]
+2026-12-19T09:22:34.0097684Z Temporarily overriding HOME='/home/runner/work/_temp/ba597948-10d7-4647-b424-d084f21f2564' before making global git config changes
+2026-12-19T09:22:34.0100335Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-19T09:22:34.0103614Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/unicom-ql/unicom-ql
+2026-12-19T09:22:34.0178132Z Deleting the contents of '/home/runner/work/unicom-ql/unicom-ql'
+2026-12-19T09:22:34.0181966Z ##[group]Initializing the repository
+2026-12-19T09:22:34.0187543Z [command]/usr/bin/git init /home/runner/work/unicom-ql/unicom-ql
+2026-12-19T09:22:34.0332339Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-19T09:22:34.0334264Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-19T09:22:34.0335387Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-19T09:22:34.0336953Z hint: call:
+2026-12-19T09:22:34.0337771Z hint:
+2026-12-19T09:22:34.0338637Z hint: 	git config --global init.defaultBranch <name>
+2026-12-19T09:22:34.0339401Z hint:
+2026-12-19T09:22:34.0340096Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-19T09:22:34.0341509Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-19T09:22:34.0342962Z hint:
+2026-12-19T09:22:34.0343882Z hint: 	git branch -m <name>
+2026-12-19T09:22:34.0345135Z hint:
+2026-12-19T09:22:34.0346408Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-19T09:22:34.0379674Z Initialized empty Git repository in /home/runner/work/unicom-ql/unicom-ql/.git/
+2026-12-19T09:22:34.0388400Z [command]/usr/bin/git remote add origin https://github.com/guguguanguan/unicom-ql
+2026-12-19T09:22:34.0474515Z ##[endgroup]
+2026-12-19T09:22:34.0476327Z ##[group]Disabling automatic garbage collection
+2026-12-19T09:22:34.0478006Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-19T09:22:34.0513335Z ##[endgroup]
+2026-12-19T09:22:34.0515367Z ##[group]Setting up auth
+2026-12-19T09:22:34.0534695Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-19T09:22:34.0574133Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-19T09:22:34.1081432Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-19T09:22:34.1143830Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-19T09:22:34.1482427Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-19T09:22:34.1511449Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-19T09:22:34.1842629Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-19T09:22:34.1889874Z ##[endgroup]
+2026-12-19T09:22:34.1890974Z ##[group]Fetching the repository
+2026-12-19T09:22:34.1900502Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +2d212ed4fce1ae7c2084483d4fa797d13d33859b:refs/remotes/origin/main
+2026-12-19T09:22:34.3992876Z From https://github.com/guguguanguan/unicom-ql
+2026-12-19T09:22:34.3994079Z  * [new ref]         2d212ed4fce1ae7c2084483d4fa797d13d33859b -> origin/main
+2026-12-19T09:22:34.3998771Z ##[endgroup]
+2026-12-19T09:22:34.3999803Z ##[group]Determining the checkout info
+2026-12-19T09:22:34.4001626Z ##[endgroup]
+2026-12-19T09:22:34.4007772Z [command]/usr/bin/git sparse-checkout disable
+2026-12-19T09:22:34.4063887Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-19T09:22:34.4095982Z ##[group]Checking out the ref
+2026-12-19T09:22:34.4100633Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-19T09:22:34.4205875Z Switched to a new branch 'main'
+2026-12-19T09:22:34.4211552Z branch 'main' set up to track 'origin/main'.
+2026-12-19T09:22:34.4217729Z ##[endgroup]
+2026-12-19T09:22:34.4268462Z [command]/usr/bin/git log -1 --format=%H
+2026-12-19T09:22:34.4295512Z 2d212ed4fce1ae7c2084483d4fa797d13d33859b
+2026-12-19T09:22:34.4593282Z ##[group]Run actions/setup-node@v4
+2026-12-19T09:22:34.4593982Z with:
+2026-12-19T09:22:34.4594481Z   node-version: 20
+2026-12-19T09:22:34.4595018Z   always-auth: false
+2026-12-19T09:22:34.4595564Z   check-latest: false
+2026-12-19T09:22:34.4599672Z   token: ***
+2026-12-19T09:22:34.4600191Z ##[endgroup]
+2026-12-19T09:22:34.6065371Z Attempting to download 20...
+2026-12-19T09:22:34.6171777Z (node:2333) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-19T09:22:34.6174453Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-19T09:22:35.1220301Z Acquiring 20.20.2 - x64 from https://github.com/actions/node-versions/releases/download/20.20.2-23521894959/node-20.20.2-linux-x64.tar.gz
+2026-12-19T09:22:35.5513625Z Extracting ...
+2026-12-19T09:22:35.5651218Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/eeda4115-0aa3-4dcc-acda-928a34ce7bd6 -f /home/runner/work/_temp/8537d5cc-6e2d-4e03-82cd-a89d6***80452
+2026-12-19T09:22:36.2004786Z Adding to the cache ...
+2026-12-19T09:22:37.8467466Z ##[group]Environment details
+2026-12-19T09:22:38.0919045Z node: v20.20.2
+2026-12-19T09:22:38.0919741Z npm: 10.8.2
+2026-12-19T09:22:38.0920289Z yarn: 1.22.22
+2026-12-19T09:22:38.0921308Z ##[endgroup]
+2026-12-19T09:22:38.1113478Z ##[group]Run npm install iconv-lite tough-cookie got@11
+2026-12-19T09:22:38.1114166Z [36;1mnpm install iconv-lite tough-cookie got@11[0m
+2026-12-19T09:22:38.1158758Z shell: /usr/bin/bash -e {0}
+2026-12-19T09:22:38.1159169Z ##[endgroup]
+2026-12-19T09:22:39.1223421Z 
+2026-12-19T09:22:39.1230725Z added 39 packages, and audited 40 packages in 934ms
+2026-12-19T09:22:39.1231156Z 
+2026-12-19T09:22:39.1231503Z 10 packages are looking for funding
+2026-12-19T09:22:39.1231880Z   run `npm fund` for details
+2026-12-19T09:22:39.1233941Z 
+2026-12-19T09:22:39.1234315Z found 0 vulnerabilities
+2026-12-19T09:22:39.1386358Z ##[group]Run node run.js
+2026-12-19T09:22:39.1386722Z [36;1mnode run.js[0m
+2026-12-19T09:22:39.1424750Z shell: /usr/bin/bash -e {0}
+2026-12-19T09:22:39.1425058Z env:
+2026-12-19T09:22:39.1425388Z   CHINAUNICOM_MOBILE: ***
+2026-12-19T09:22:39.1425705Z   CHINAUNICOM_PASSWORD: ***
+2026-12-19T09:22:39.1425997Z   CHINAUNICOM_CODE: 
+2026-12-19T09:22:39.1426253Z   CHINAUNICOM_APPID: 
+2026-12-19T09:22:39.1426529Z   CHINAUNICOM_TITLE: ***
+2026-12-19T09:22:39.1427326Z   CHINAUNICOM_DESC: ***
+2026-12-19T09:22:39.1427661Z   CHINAUNICOM_HTTP_TIMEOUT: ***
+2026-12-19T09:22:39.1427953Z   DD_BOT_TOKEN: 
+2026-12-19T09:22:39.1428190Z   DD_BOT_SECRET: 
+2026-12-19T09:22:39.1428444Z ##[endgroup]
+2026-12-19T09:22:40.3670433Z 加载sendNotify，当前版本: 20240612
+2026-12-19T09:22:40.3678440Z 开始发送通知...
+2026-12-19T09:22:40.3678994Z 通知标题: 联通余量
+2026-12-19T09:23:24.2928491Z 版本: 2024-11-15 22:26:54(不是自动设为最新值 因为我懒 需要的时候 用来确认版本 🐶)
+2026-12-19T09:23:24.2929371Z NAMESPACE: ChinaUnicom
+2026-12-19T09:23:24.2929742Z 
+2026-12-19T09:23:24.2930211Z 🔔10010v4, 开始!
+2026-12-19T09:23:24.2930711Z [Node.js] dataFile
+2026-12-19T09:23:24.2931171Z 10010v4-box.dat
+2026-12-19T09:23:24.2931732Z 🔛 [脚本开始] 2026/12/19 09:22:39
+2026-12-19T09:23:24.2932296Z [cookie] ```-```
+2026-12-19T09:23:24.2932888Z [appId] ```-```
+2026-12-19T09:23:24.2933693Z [mobile] ```***```
+2026-12-19T09:23:24.2934199Z [password] ```***```
+2026-12-19T09:23:24.2934658Z [tokenOnline] ```-```
+2026-12-19T09:23:24.2935762Z ⚠️ 检测到当前未填写 appId, 将使用新方案. 可以先尝试不填写 appId. 若无法使用, 请填写 appId, 并保存. 如何获取, 请自己 Google
+2026-12-19T09:23:24.2936649Z [密码登录] 将尝试使用 appId, 手机号, 服务密码登录
+2026-12-19T09:23:24.2937453Z 🔛 [密码登录] 开始
+2026-12-19T09:23:24.2937874Z appId: 
+2026-12-19T09:23:24.2938276Z 🌐 进行请求
+2026-12-19T09:23:24.2938636Z {
+2026-12-19T09:23:24.2939059Z   "method": "post",
+2026-12-19T09:23:24.2939705Z   "url": "https://m.client.10010.com/mobileService/login.htm",
+2026-12-19T09:23:24.2943345Z   "body": "mobile=Pt2Lmd43mq1olmBnk6PELe0ejb5DEealuIQrl802pVm4aZE2EqqfaFDL1xGYudRuJoI%2BOnqAhJl4WfXxkDi8NAuNStOi%2FKw%2FSr2KHLMdaD%2FVWqLGocxixWdMNsp%2BpH%2BCQHKjIPqn4n4GgouWcnFzzyfuqcujfXJ%2BxiU2yj90uvE%3D&***",
+2026-12-19T09:23:24.2944406Z   "headers": {
+2026-12-19T09:23:24.2944786Z     "Content-Type": "application/x-www-form-urlencoded",
+2026-12-19T09:23:24.2945508Z     "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2211133C Build/UKQ1.230804.001);unicom{version:android@11.0900}"
+2026-12-19T09:23:24.2946457Z   },
+2026-12-19T09:23:24.2946712Z   "timeout": 10***
+2026-12-19T09:23:24.2946989Z }
+2026-12-19T09:23:24.2947779Z 
+2026-12-19T09:23:24.2948055Z ❗️10010v4, 错误!
+2026-12-19T09:23:24.2948258Z 
+2026-12-19T09:23:24.2948269Z 
+2026-12-19T09:23:24.2948408Z ❗️10010v4, 错误!
+2026-12-19T09:23:24.2948552Z 
+2026-12-19T09:23:24.2948695Z [通知] 传入参数
+2026-12-19T09:23:24.2949067Z {"title":"联通余量","subt":"❌ ","desc":"请求超时"}
+2026-12-19T09:23:24.2949416Z 未读取到 Bark 设置
+2026-12-19T09:23:24.2949727Z Node 环境 尝试加载 sendNotify
+2026-12-19T09:23:24.2950232Z sendNotify 文件: /home/runner/work/unicom-ql/unicom-ql/sendNotify.js
+2026-12-19T09:23:24.2950716Z Node 环境 将使用 sendNotify
+2026-12-19T09:23:24.2951001Z [数据时间]
+2026-12-19T09:23:24.2951134Z 
+2026-12-19T09:23:24.2951273Z ⌛ [脚本时长] 1秒
+2026-12-19T09:23:24.2951649Z 🔚 [脚本结束] 2026/12/19 09:22:40
+2026-12-19T09:23:24.2952036Z Node.js 环境 尝试写入 Cookie 文件供其他工具使用
+2026-12-19T09:23:24.2952462Z /home/runner/work/unicom-ql/unicom-ql/10010v4_cookie.txt
+2026-12-19T09:23:24.2952953Z Node.js 环境 尝试写入 Account 文件供其他工具使用
+2026-12-19T09:23:24.2953369Z /home/runner/work/unicom-ql/unicom-ql/10010v4_account.txt
+2026-12-19T09:23:24.2953736Z [result]
+2026-12-19T09:23:24.2954185Z {"title":"联通余量","subt":"❌ ","desc":"请求超时","endTime":"09:22:40"}
+2026-12-19T09:23:24.2954451Z 
+2026-12-19T09:23:24.2954624Z 🔔10010v4, 结束! 🕛 1.193 秒
+2026-12-19T09:23:24.2954795Z 
+2026-12-19T09:23:24.2954902Z EXIT:1
+2026-12-19T09:23:24.3067003Z ##[group]Run actions/upload-artifact@v4
+2026-12-19T09:23:24.3067620Z with:
+2026-12-19T09:23:24.3067856Z   name: query-log
+2026-12-19T09:23:24.3068107Z   path: result.log
+2026-12-19T09:23:24.3068360Z   retention-days: 7
+2026-12-19T09:23:24.3068623Z   if-no-files-found: warn
+2026-12-19T09:23:24.3068893Z   compression-level: 6
+2026-12-19T09:23:24.3069151Z   overwrite: false
+2026-12-19T09:23:24.3069411Z   include-hidden-files: false
+2026-12-19T09:23:24.3069698Z ##[endgroup]
+2026-12-19T09:23:24.4800498Z (node:2410) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-19T09:23:24.4801464Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-19T09:23:24.4848954Z With the provided path, there will be 1 file uploaded
+2026-12-19T09:23:24.4875515Z Artifact name is valid!
+2026-12-19T09:23:24.4888541Z Root directory input is valid!
+2026-12-19T09:23:24.6908073Z Beginning upload of artifact content to blob storage
+2026-12-19T09:23:24.7104683Z (node:2410) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-19T09:23:24.7414691Z Uploaded bytes 1586
+2026-12-19T09:23:24.7584339Z Finished uploading artifact content to blob storage!
+2026-12-19T09:23:24.7585421Z SHA256 digest of uploaded artifact zip is 723721f2540171134e816953ce3b58a303e4a21888e8d0c4ae3dc8d6abf0849c
+2026-12-19T09:23:24.7586748Z Finalizing artifact upload
+2026-12-19T09:23:25.0770794Z Artifact query-log.zip successfully finalized. Artifact ID 17303170567
+2026-12-19T09:23:25.0772203Z Artifact query-log has been successfully uploaded! Final size is 1586 bytes. Artifact ID is 17303170567
+2026-12-19T09:23:25.0780773Z Artifact download URL: https://github.com/guguguanguan/unicom-ql/actions/runs/50470288453/artifacts/17303170567
+2026-12-19T09:23:25.1024534Z Post job cleanup.
+2026-12-19T09:23:25.2282265Z (node:2422) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-19T09:23:25.2283675Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-19T09:23:25.2472044Z Post job cleanup.
+2026-12-19T09:23:25.3469000Z [command]/usr/bin/git version
+2026-12-19T09:23:25.3540895Z git version 2.56.1
+2026-12-19T09:23:25.3592055Z Temporarily overriding HOME='/home/runner/work/_temp/a73bbe3b-d652-4ad9-a8fc-f***cd53268fc' before making global git config changes
+2026-12-19T09:23:25.3609260Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-19T09:23:25.3612329Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/unicom-ql/unicom-ql
+2026-12-19T09:23:25.3662578Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-19T09:23:25.3720598Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-19T09:23:25.4198488Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-19T09:23:25.4236601Z http.https://github.com/.extraheader
+2026-12-19T09:23:25.4250304Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-19T09:23:25.4320747Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-19T09:23:25.4764909Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-19T09:23:25.4800262Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-19T09:23:25.5288218Z Cleaning up orphan processes
+2026-12-19T09:23:25.5747425Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
