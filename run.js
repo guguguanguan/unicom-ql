@@ -47,8 +47,8 @@ if (proxyUrl) {
     agent: { http: new HttpProxyAgent(proxyUrl), https: new HttpsProxyAgent(proxyUrl) },
   });
 }
-
 const logs = [];
+if (proxyUrl) logs.push('[proxy] got 已注入代理: ' + proxyUrl);
 const procShim = {
   env,
   version: process.version,
