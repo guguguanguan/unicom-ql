@@ -1,0 +1,14 @@
+{
+  "name": "unicom-ql",
+  "version": "1.0.0",
+  "private": true,
+  "description": "联通余量查询 - GitHub Actions 定时跑，手机随时看",
+  "scripts": {
+    "start": "node run.js"
+  },
+  "dependencies": {
+    "got": "^11.8.6",
+    "iconv-lite": "^0.7.3",
+    "tough-cookie": "^6.1.1"
+  }
+}

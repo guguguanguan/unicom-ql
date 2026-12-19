@@ -1,0 +1,36 @@
+name: 联通余量查询
+
+on:
+  workflow_dispatch:        # 手动触发（手机仓库页点 Run）
+  schedule:
+    - cron: '0 1 * * *'     # 每天 09:00 北京时间（UTC 01:00）
+    - cron: '0 10 * * *'    # 每天 18:00 北京时间（UTC 10:00）
+
+jobs:
+  query:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: 安装依赖
+        run: npm install iconv-lite tough-cookie got@11
+      - name: 运行查询
+        env:
+          CHINAUNICOM_MOBILE: ${{ secrets.CHINAUNICOM_MOBILE }}
+          CHINAUNICOM_PASSWORD: ${{ secrets.CHINAUNICOM_PASSWORD }}
+          CHINAUNICOM_CODE: ${{ secrets.CHINAUNICOM_CODE }}
+          CHINAUNICOM_APPID: ${{ secrets.CHINAUNICOM_APPID }}
+          CHINAUNICOM_TITLE: ${{ secrets.CHINAUNICOM_TITLE }}
+          CHINAUNICOM_DESC: ${{ secrets.CHINAUNICOM_DESC }}
+          DD_BOT_TOKEN: ${{ secrets.DD_BOT_TOKEN }}
+          DD_BOT_SECRET: ${{ secrets.DD_BOT_SECRET }}
+        run: node run.js
+      - name: 上传日志
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: query-log
+          path: result.log
+          retention-days: 7

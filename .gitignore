@@ -1,0 +1,5 @@
+node_modules/
+result.log
+*.dat
+10010v4_cookie.txt
+10010v4_account.txt
