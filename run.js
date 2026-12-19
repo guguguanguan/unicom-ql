@@ -69,7 +69,7 @@ try {
 }
 
 (async () => {
-  await new Promise(r => setTimeout(r, 30000));
+  await new Promise(r => setTimeout(r, 45000));
   const out = logs.join('\n');
   fs.writeFileSync(path.join(dir, 'result.log'), out);
   console.log(out);
