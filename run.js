@@ -34,6 +34,20 @@ const env = {
   DD_BOT_SECRET: process.env.DD_BOT_SECRET || '',
 };
 
+// —— 代理注入：联通 m.client.10010.com 拒收海外 runner 的 IP（521）——
+// 脚本 initGotEnv 里 this['got'] = require('got')，拦截 require 换成带代理的实例。
+// 代理地址来自 secret CHINAUNICOM_PROXY（如 http://127.0.0.1:7890），不设则直连。
+const gotOrig = require('got');
+const proxyUrl = process.env.CHINAUNICOM_PROXY || '';
+let gotFinal = gotOrig;
+if (proxyUrl) {
+  const { HttpProxyAgent } = require('http-proxy-agent');
+  const { HttpsProxyAgent } = require('https-proxy-agent');
+  gotFinal = gotOrig.extend({
+    agent: { http: new HttpProxyAgent(proxyUrl), https: new HttpsProxyAgent(proxyUrl) },
+  });
+}
+
 const logs = [];
 const procShim = {
   env,
@@ -51,7 +65,7 @@ const ctx = vm.createContext({
     error: (...a) => logs.push('E: ' + a.join(' ')),
   },
   process: procShim,
-  require: (m) => require(m),
+  require: (m) => (m === 'got' ? gotFinal : require(m)),
   module: { exports: {} },
   exports: {},
   Buffer,

@@ -25,6 +25,7 @@ jobs:
           CHINAUNICOM_TITLE: ${{ secrets.CHINAUNICOM_TITLE }}
           CHINAUNICOM_DESC: ${{ secrets.CHINAUNICOM_DESC }}
           CHINAUNICOM_HTTP_TIMEOUT: ${{ secrets.CHINAUNICOM_HTTP_TIMEOUT }}
+          CHINAUNICOM_PROXY: ${{ secrets.CHINAUNICOM_PROXY }}
           DD_BOT_TOKEN: ${{ secrets.DD_BOT_TOKEN }}
           DD_BOT_SECRET: ${{ secrets.DD_BOT_SECRET }}
         run: node run.js

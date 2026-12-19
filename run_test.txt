@@ -1,0 +1,64 @@
+加载sendNotify，当前版本: 20240612
+开始发送通知...
+通知标题: 联通余量
+版本: 2024-11-15 22:26:54(不是自动设为最新值 因为我懒 需要的时候 用来确认版本 🐶)
+NAMESPACE: ChinaUnicom
+
+🔔10010v4, 开始!
+[Node.js] dataFile
+10010v4-box.dat
+🔛 [脚本开始] 2026/12/19 18:05:46
+[cookie] ```-```
+[appId] ```-```
+[mobile] ```17516392536```
+[password] ```008018```
+[tokenOnline] ```-```
+⚠️ 检测到当前未填写 appId, 将使用新方案. 可以先尝试不填写 appId. 若无法使用, 请填写 appId, 并保存. 如何获取, 请自己 Google
+[密码登录] 将尝试使用 appId, 手机号, 服务密码登录
+🔛 [密码登录] 开始
+appId: 
+🌐 进行请求
+{
+  "method": "post",
+  "url": "https://m.client.10010.com/mobileService/login.htm",
+  "body": "mobile=VUnZWNRSljO%2FvRw5lsbSYht0GzHait7eb%2BRnFvU6YPDIyHJ9rJ2YwjMevwCkegb2pHMt8yLAwRE%2FTx%2Fhe1I2LjulU8iZR3AAxNGNyIZVmw1Mzy8%2FR7ky3r0pIUwnt4hoiCGS2bZDAqotqtQb1dJPWD5IKB6Yf3uOAe7arR97NAs%3D&password=FSjhKNdG%2FZuQjA%2Fa8xT7bbiVMFNWx2fDoM35bPxcpZyCl19Ncg8FYGgQlRpK5ijmM7QRuOVYwDUuPRWX6OeUHObrHkTRZnEDHVA65cm8g14ksH5ro3%2BcSzFJnYKNffj6he2gZ0uIJTYiroTCM7zjo7CXjsyC2MswEZApib9xll8%3D&appId=ChinaunicomMobileBusiness&isFirstInstall=1&version=android%4011.0900",
+  "headers": {
+    "Content-Type": "application/x-www-form-urlencoded",
+    "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2211133C Build/UKQ1.230804.001);unicom{version:android@11.0900}"
+  },
+  "timeout": 61000
+}
+↓ res status
+200
+↓ res body
+{"dsc":"您输入的密码错误，请重新输入或使用短信验证码登录【ECS11721】","type":"","filename":"","menuurl":"","desmobile":"","code":"2"}
+
+❗️10010v4, 错误!
+Error: 您输入的密码错误，请重新输入或使用短信验证码登录【ECS11721】
+    at sign (evalmachine.<anonymous>:3:160690)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async main (evalmachine.<anonymous>:3:137387)
+    at async evalmachine.<anonymous>:3:132181
+
+❗️10010v4, 错误!
+
+[通知] 传入参数
+{"title":"联通余量","subt":"❌ 错误","desc":"您输入的密码错误，请重新输入或使用短信验证码登录【ECS11721】"}
+未读取到 Bark 设置
+Node 环境 尝试加载 sendNotify
+sendNotify 文件: D:\work Buddy\2026-12-19-00-39-56\unicom-ql\sendNotify.js
+Node 环境 将使用 sendNotify
+[数据时间]
+
+⌛ [脚本时长] 0秒
+🔚 [脚本结束] 2026/12/19 18:05:46
+Node.js 环境 尝试写入 Cookie 文件供其他工具使用
+D:\work Buddy\2026-12-19-00-39-56\unicom-ql\10010v4_cookie.txt
+Node.js 环境 尝试写入 Account 文件供其他工具使用
+D:\work Buddy\2026-12-19-00-39-56\unicom-ql\10010v4_account.txt
+[result]
+{"title":"联通余量","subt":"❌ 错误","desc":"您输入的密码错误，请重新输入或使用短信验证码登录【ECS11721】","endTime":"18:05:46"}
+
+🔔10010v4, 结束! 🕛 0.407 秒
+
+EXIT:1
