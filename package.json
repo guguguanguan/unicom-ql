@@ -9,6 +9,8 @@
   "dependencies": {
     "got": "^11.8.6",
     "iconv-lite": "^0.7.3",
+    "libsodium-wrappers": "^0.8.4",
+    "node-forge": "^1.4.5",
     "tough-cookie": "^6.1.1"
   }
 }

@@ -26,6 +26,8 @@ const env = {
   ChinaUnicom_10010v4_appid: process.env.CHINAUNICOM_APPID || '',
   ChinaUnicom_10010v4_title: process.env.CHINAUNICOM_TITLE || '[套餐]',
   ChinaUnicom_10010v4_desc: process.env.CHINAUNICOM_DESC || '',
+  // HTTP 超时（秒）：海外 runner 访问联通接口慢，默认 15s 不够
+  ChinaUnicom_10010v4_http_timeout: process.env.CHINAUNICOM_HTTP_TIMEOUT || '60',
   // 钉钉推送（sendNotify.js 读取）
   DD_BOT_TOKEN: process.env.DD_BOT_TOKEN || '',
   DD_BOT_SECRET: process.env.DD_BOT_SECRET || '',
